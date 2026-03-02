@@ -1,0 +1,85 @@
+---
+title: "M02-Introduction to Data Science in R-Reflection"
+author: "Alexander Alonso"
+date: today
+format:
+  html:
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+editor: visual
+execute:
+  freeze: auto
+---
+
+## Summarize new things you learned in this module about reproducible data science and literate coding.
+
+In this module, I learned about reproducible data science and literate coding. Reproducible data is creating a complete workflow that lets other people, or even yourself, get the same results using the same data and code. They mentioned the differences between reproducibility and replicability. Reproducibility is the same data and code with the same results, while replicability is new data, with the same research question, and similar results. Literate coding is combining written explanations and code chunks and their visual outputs into one document, like R Markdown. There, they make the analysis a lot cleaner and easier to share with others. A researcher can render a lot of different outputs and make sure the versions have the same analysis.
+
+::: callout-important
+Reproducibility means getting the same results using the same data and code.
+:::
+
+::: panel-tabset
+## Reproducibility
+
+Same data + same code = same results.
+
+## Replicability
+
+New data + same question = consistent results.
+:::
+
+## Summarize the instructor's lecture about Quarto that you found impressive
+
+From the instructor’s lecture about Quarto, what I found most impressive was how you can format citations differently by depending on whether the author’s name is inside or outside the parentheses; Quarto then automatically adjusts its. I also really liked it when he who is showcasing the cross-referencing, mainly how the different figures and tables can be labeled and then turned into links that are clickable. I also found useful the footnotes and side notes with special blocks. I could definitely see myself using Quarto now for things like school, such as note-taking, research papers, and presentations. This would all make my work look very professional and well-organized. I could also see myself using it in the future as well for my career for the industry that I join.
+
+## Summarize the video presentation about reproducibility crisis
+
+The video presentation about the reproducibility crisis talks about how it’s a problem that many researchers have, where they aren’t able to consistently reproduce results, even when using the same data or methods. They talk about how a 2016 survey by Nature said 90% of scientists believe there is a reproducibility crisis, and many of them said they can’t reproduce the work of others and even their own. This is because of missing documentation and outdated software that prevent old code from running. In my field, reproducible crisis would be a big problem because we need analyses with complex code and data files, and without good documentation and workflow, it would be very difficult to have to redo results/past work. Quarto can definitely help because it solves those problems by combining code and results in one document. This makes the analyses very clean and easy to read. Quarto automatically renders outputs right from the code, [^1] so there won’t be any problems with anything else that doesn’t reflect the actual analysis.
+
+[^1]: This helps reduce copy-paste errors and ensures that results always match the actual analysis.
+
+::: callout-note
+The reproducibility crisis is not just a problem—it is an opportunity to improve research workflows.
+:::
+
+## Summarize what you learned about the Tidyverse ecosystem in R. What can you do with R?
+
+In this module, I learned a lot of Tidyverse ecosystem in R. I know that Tidyverse is a collection of R packages that is designed for data science. They all built around the concept of “tidy data,” which means that each variable is a column, each observation is a row, and each value is meant to be stored in a single cell. For Tidyverse, you have to first import data, then clean and reshape it with tidyr, then transform and change it with dplyr, with functions like filter, select, mutate, and summarize. Then you can visualize it with ggplot 2. With R, I can perform reproducible research by writing scripts or R markdown documents where other people can get the same results by rerunning it. I can manage data, automate functions, and create very high-quality charts for statistics and analysis. With R Studio, I can get tools, organize projects, and manage code better.
+
+::: callout-tip
+### The Tidyverse Workflow
+
+1.  **Import** data (readr, readxl)\
+2.  **Clean & reshape** data (tidyr)\
+3.  **Transform** data (dplyr)\
+4.  **Visualize** results (ggplot2)\
+5.  **Report** findings (Quarto / R Markdown)
+:::
+
+::: callout-important
+With R, I can: - Perform reproducible research - Create high-quality visualizations - Automate data workflows - Build professional reports
+:::
+
+## Choose two packages beyond the Tidyverse ecosystem, base R, and Quarto
+
+Two packages that are beyond Tidyverse, base R, and Quarto that could enhance my career are data.table and shiny. The data.table can help with my career because there's a package that is very valuable for working with large data sets, as it is meant and was built for high speeds and efficiency. It can handle millions of rows very quickly and is usually faster than some of the other data tools. This would be very important in industries that are very data heavy. Learning and mastering data.table would help me get better at working with big data and high-performance analysis. Now, this shiny package would let me build interactive web applications right from R. What's shiny, I would be able to create dashboards and tools where users can change their inputs and see the new/updated results in real time. This is a very good packaging because it is different from just regular analysis, and let me showcase insights in an interactive way. Both of these packages would improve my skills and enhance my career.
+
+| Package    | Best For         | Why It Matters        |
+|------------|------------------|-----------------------|
+| data.table | Large datasets   | High-speed processing |
+| shiny      | Interactive apps | Real-time dashboards  |
+
+## Refer to the debate on R vs. Python. What is your take?
+
+In my personal opinion, the videos are less about which language is considered the better one but more about which one fits my goals and interests. Python is a good choice if you just want a general programming language that would work very well with things like data engineering, automation, web development, or deep learning. A lot of different industries use Python, and it has a very large community that you could use for support.  For R, it would be better for people who prefer more statistics, research, and advanced data that could be visualized in a high-quality manner. It has tools for reporting and creating nice charts. So, this debate really just comes down to which language you prefer more and would help you with your career. Both of the languages are good and will take you far in learning how to program.
+
+| Language | Strength                      |
+|----------|-------------------------------|
+| Python   | Versatility and deep learning |
+| R        | Statistics and visualization  |
+
+> The debate is less about which language is better and more about which fits your goals.
