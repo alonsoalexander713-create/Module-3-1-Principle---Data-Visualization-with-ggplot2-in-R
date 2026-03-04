@@ -16,7 +16,7 @@ editor: visual
 execute: 
   freeze: auto
   warning: false  
-  error: true
+  error: false
   editor_options:
     chunk_output_type:console
 ---
@@ -198,3 +198,7 @@ cars %>%
   theme_bw()
 
 ```
+
+# GitHub Copilot Application
+
+![](images/copilot.png)
